@@ -17,7 +17,7 @@ A Wiki do repositório **`aplicacao-educacional`** tem como objetivo oferecer in
 
 # Sumário 📑
 
-- [Visão Geral do Projeto](https://github.com/phpdias/top-k-elementos/wiki/1.-Vis%C3%A3o-Geral-do-Projeto)
-- [Estrutura do Projeto](https://github.com/phpdias/top-k-elementos/wiki/2.-Estrutura-do-Projeto)
-- [Algoritmos e Complexidade](https://github.com/phpdias/top-k-elementos/wiki/3.-Algoritmos-e-Complexidade)
-- [Instruções de Execução](https://github.com/phpdias/top-k-elementos/wiki/4.-Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
+- [Visão Geral do Projeto](https://github.com/peudias/aplicacao-educacional/wiki/1.-Vis%C3%A3o-Geral-do-Projeto)
+- [Estrutura do Projeto](https://github.com/peudias/aplicacao-educacional/wiki/2.-Estrutura-do-Projeto)
+- [Algoritmos e Complexidade](https://github.com/peudias/aplicacao-educacional/wiki/3.-Algoritmos-e-Complexidade)
+- [Instruções de Execução](https://github.com/peudias/aplicacao-educacional/wiki/4.-Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
