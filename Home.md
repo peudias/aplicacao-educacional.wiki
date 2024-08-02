@@ -11,7 +11,7 @@
 
 <div align="justify">
 
-A Wiki do repositório **`aplicacao-educacional`** tem como objetivo oferecer informações e orientações sobre a especificação, projeto e implementação de uma aplicação que integra várias outras aplicações educacionais no eixo de sistemas. Essa aplicação foi desenvolvida como parte de um trabalho acadêmico, focado em aplicar conhecimentos das disciplinas de **Controle de Sistemas Dinâmicos** e **Sinais e Sistemas Lineares**. O projeto visa reforçar a compreensão teórica com práticas aplicadas, promovendo um aprendizado mais interativo e eficaz nessas áreas.
+A Wiki do repositório **`aplicacao-educacional`** tem como objetivo oferecer informações e orientações sobre a especificação, projeto e implementação de uma aplicação que integra outras aplicações educacionais no eixo de sistemas. Essa aplicação foi desenvolvida como parte de um trabalho acadêmico, focado em aplicar conhecimentos das disciplinas de **Controle de Sistemas Dinâmicos** e **Sinais e Sistemas Lineares**. O projeto visa reforçar a compreensão teórica com práticas aplicadas, promovendo um aprendizado mais interativo e eficaz nessas áreas.
 
 </div>
 
