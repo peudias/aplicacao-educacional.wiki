@@ -1,5 +1,3 @@
-Welcome to the aplicacao-educacional wiki!
-
 <div style="display: inline_block" align="left">
   <img align="center" alt="VS" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
   <img align="center" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
@@ -13,7 +11,7 @@ Welcome to the aplicacao-educacional wiki!
 
 <div align="justify">
 
-A Wiki do projeto de **`top-k-elementos`** tem como objetivo fornecer informações e orientações sobre a especificação, projeto e implementação de um sistema que encontra os k itens mais valiosos de uma coleção de dados. Este sistema foi desenvolvido como parte de um trabalho acadêmico, que visa utilizar hash para contar a frequência de todos os itens, enquanto o heap se aplica na manutenção de uma lista dos k itens de maior valor.
+A Wiki do repositório **`aplicacao-educacional`** tem como objetivo oferecer informações e orientações sobre a especificação, projeto e implementação de uma aplicação que integra várias outras aplicações educacionais no eixo de sistemas. Essa aplicação foi desenvolvida como parte de um trabalho acadêmico, focado em aplicar conhecimentos das disciplinas de **Controle de Sistemas Dinâmicos** e **Sinais e Sistemas Lineares**. O projeto visa reforçar a compreensão teórica com práticas aplicadas, promovendo um aprendizado mais interativo e eficaz nessas áreas.
 
 </div>
 
